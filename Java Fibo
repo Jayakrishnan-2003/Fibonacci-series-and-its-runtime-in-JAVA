@@ -1,0 +1,27 @@
+public class PRfibo {
+  public static void fibo(int n) {
+	  if(n<=0) return;
+	  int a=1,b=2;
+	  System.out.println(" "+a);
+	  if(n==1) return;
+	  System.out.println(" "+b);
+	  for(int i=3;i<=n;i++)
+	  {
+		  int c=a+b;
+		  System.out.println(" "+c);
+		  a=b;
+		  b=c;
+	  }
+  }
+  public static void main(String[]args)
+  {
+	  long starttime=System.nanoTime();
+	  fibo(7);
+	  long endtime=System.nanoTime();
+	  long duration=endtime-starttime;
+	  double milliseconds=duration/1000000;
+	  System.out.println("***********************");
+	  System.out.println("Process completed");
+	  System.out.println("Time taken :"+milliseconds+" ms");
+  }
+}
